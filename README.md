@@ -10,6 +10,7 @@
 [![pytest](https://github.com/wwang721/pyafv/actions/workflows/tests.yml/badge.svg)](https://github.com/wwang721/pyafv/actions/workflows/tests.yml)
 [![Codecov](https://codecov.io/github/wwang721/pyafv/branch/main/graph/badge.svg?token=VSXSOX8HVS)](https://codecov.io/github/wwang721/pyafv/tree/main)
 [![Documentation](https://app.readthedocs.org/projects/pyafv/badge/?version=latest)](https://pyafv.readthedocs.io)
+[![Soft Matter](https://img.shields.io/badge/DOI-10.1039%2FD6SM00409A-blue)](https://doi.org/10.1039/D6SM00409A)
 [![arXiv:2604.15481](https://img.shields.io/badge/arXiv-2604.15481-grey.svg?colorB=a42c25&logo=arxiv)](https://doi.org/10.48550/arXiv.2604.15481)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pyafv/assets/blob/main/jupyter/index.ipynb)
 
@@ -153,15 +154,20 @@ Below are representative simulation snapshots generated using the code:
 
 ## Citing the package
 
-To cite **PyAFV**, please refer to the associated paper available on [arXiv](
-https://doi.org/10.48550/arXiv.2604.15481). Here is a ready-made BibTeX entry:
+To cite **PyAFV**, please refer to the associated paper published in [**Soft Matter**](
+https://doi.org/10.1039/D6SM00409A) **[Cover Article]**. Here is a ready-made BibTeX entry:
 ```bibtex
 @article{wang2026divergence,
   title   = {{Divergence of detachment forces in the finite Voronoi model}},
   author  = {Wang, Wei and Camley, Brian A.},
-  journal = {arXiv preprint arXiv:2604.15481},
+  journal = {Soft Matter},
+  volume  = {22},
+  number  = {48},
+  pages   = {8097-8109},
   year    = {2026},
-  doi     = {10.48550/arXiv.2604.15481}
+  month   = {12},
+  issn    = {1744-683X},
+  doi     = {10.1039/D6SM00409A}
 }
 ```
 
@@ -184,7 +190,7 @@ https://doi.org/10.48550/arXiv.2604.15481). Here is a ready-made BibTeX entry:
   <tr>
     <td id="wang2026divergence" valign="top">[3]</td>
     <td>
-      W. Wang (汪巍) and B. A. Camley, <em>Divergence of detachment forces in the finite Voronoi model</em>, <a href="https://doi.org/10.48550/arXiv.2604.15481">arXiv:2604.15481 [cond-mat.soft] (2026)</a>.
+      W. Wang (汪巍) and B. A. Camley, <em>Divergence of detachment forces in the finite Voronoi model</em>, <a href="https://doi.org/10.1039/D6SM00409A">Soft Matter <strong>22</strong>, 8097 (2026)</a>.
     </td>
   </tr>
 </table>
